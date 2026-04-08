@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+}
+ 
+header {
+  background-color:#8a2be2;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+}
+ 
+section {
+  background: linear-gradient(900deg,#8a2be2,#5d1d99,#5d1d99,#2d0e4b);
+}
+ 
+section img {
+  max-width: 90%;
+}
+ 
+.form-evento{
+  background:linear-gradient(900deg,#8a2be2,#5d1d99,#5d1d99,#2d0e4b);
+  padding: 32px 28px;
+  border-radius: 16px;
+  width: 384px;
+  max-width: 90%;
+  margin: 64px auto;
+}
